@@ -1,0 +1,192 @@
+C:/Users/Pavalion/Documents/VHDL_sec/encoder_case.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/encoder_case.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity encoder_case
+-- Compiling architecture Behavioral of encoder_case
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/mv.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/mv.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity mv
+-- Compiling architecture concurrent of mv
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/mg.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/mg.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity mg
+-- Compiling architecture Behavioral of mg
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/andgate.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\Pavalion\Documents\VHDL_sec\andgate.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity AND_GATE
+-- Compiling architecture Behavioral of AND_GATE
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/muxtop.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/muxtop.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity muxtop
+-- Compiling architecture Behavioral of muxtop
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/shift.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/shift.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity shift
+-- Compiling architecture behave of shift
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/tb_nand_gate.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/tb_nand_gate.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_nand_gate
+-- Compiling architecture testbench of tb_nand_gate
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/decod.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/decod.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity decod
+-- Compiling architecture using_when_else of decod
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/task4_Whilelooptb.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/task4_Whilelooptb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity task4_Whilelooptb
+-- Compiling architecture sim of task4_Whilelooptb
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/clkmul.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/clkmul.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity clkmul
+-- Compiling architecture Behavioral of clkmul
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/ro.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/ro.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ro
+-- Compiling architecture behave of ro
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/nand_gate.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/nand_gate.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity nand_gate
+-- Compiling architecture Behavioral of nand_gate
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/s7.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/s7.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity s7
+-- Compiling architecture behavioral of s7
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/task2_tb.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/task2_tb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity task2_tb
+-- Compiling architecture sim of task2_tb
+
+} {} {}} C:/Users/Pavalion/Documents/hello_tb.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\Pavalion\Documents\hello_tb.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity hello_tb
+-- Compiling architecture sim of hello_tb
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/gray.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/gray.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity binary_to_gray
+-- Compiling architecture xor_based of binary_to_gray
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/logicTB.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/logicTB.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity LogicTB
+-- Compiling architecture behavior of LogicTB
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/task3_forlooptb.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/task3_forlooptb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity task3_forlooptb
+-- Compiling architecture sim of task3_forlooptb
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/fa.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/fa.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity fa
+-- Compiling architecture Behavioral of fa
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/LogicGate.vhd {0 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/LogicGate.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity LogicGate
+-- Compiling architecture Behavioral of LogicGate
+** Error: C:/Users/Pavalion/Documents/VHDL_sec/LogicGate.vhd(15): near "or": (vcom-1576) expecting ';'.
+** Note: C:/Users/Pavalion/Documents/VHDL_sec/LogicGate.vhd(16): VHDL Compiler exiting
+
+} {8.0 9.0} {}} C:/Users/Pavalion/Documents/VHDL_sec/testbench.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/testbench.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity LogicGate_tb
+-- Compiling architecture behavior of LogicGate_tb
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/andTB.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/andTB.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity AND_GATE_TB
+-- Compiling architecture Behavioral of AND_GATE_TB
+-- Loading entity AND_GATE
+
+} {} {}} C:/Users/Pavalion/Documents/VHDL_sec/ClkMultiplier.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Pavalion/Documents/VHDL_sec/ClkMultiplier.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ClkMultiplier
+-- Compiling architecture Behavioral of ClkMultiplier
+
+} {} {}}
